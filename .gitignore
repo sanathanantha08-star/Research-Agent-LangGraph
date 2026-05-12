@@ -8,4 +8,4 @@ reports/
 memory/
 checkpoints/
 .DS_Store
-EOF
+EOF.env
