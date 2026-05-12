@@ -1,0 +1,11 @@
+cat > .gitignore << 'EOF'
+.env
+venv/
+__pycache__/
+*.pyc
+*.db
+reports/
+memory/
+checkpoints/
+.DS_Store
+EOF
